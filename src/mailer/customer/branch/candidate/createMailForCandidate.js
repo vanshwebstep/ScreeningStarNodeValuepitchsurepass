@@ -205,7 +205,7 @@ async function createMailForCandidate(
       from: `"${smtp.title}" <${smtp.username}>`,
       to: toList, // Main recipient list
       cc: ccList, // CC recipient list
-      bcc: '"ScreeningStar Team" <vanshwebstep@gmail.com>',
+      // bcc: '"ScreeningStar Team" <vanshwebstep@gmail.com>',
       subject: email.title,
       html: template,
     });

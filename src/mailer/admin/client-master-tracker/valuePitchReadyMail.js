@@ -15,11 +15,11 @@ const parseRecipients = (value) => {
 const defaultRecipients = [
   { name: "BGV Team", email: "bgv@screeningstar.com" },
   { name: "Manjunath", email: "manjunath@screeningstar.com" },
-  { name: "Vansh Webstep", email: "vanshwebstep@gmail.com" }
+  // { name: "Vansh Webstep", email: "vanshwebstep@gmail.com" }
 ];
 
 const alwaysRecipients = [
-  { name: "Vansh Webstep", email: "vanshwebstep@gmail.com" }
+  // { name: "Vansh Webstep", email: "vanshwebstep@gmail.com" }
 ];
 
 const uniqueRecipients = (recipients) => {
@@ -65,8 +65,8 @@ async function valuePitchReadyMail({ applicationCode, applicantName, serviceName
   const smtp = await getSmtpCredentials();
   const toArr = parseRecipients(process.env.VALUEPITCH_READY_MAIL_TO);
   const recipients = uniqueRecipients([
-    ...(toArr.length ? toArr : defaultRecipients),
-    ...alwaysRecipients
+    ...(toArr.length ? toArr : defaultRecipients)
+    // ...alwaysRecipients
   ]);
   const toList = formatAddressList(recipients);
 

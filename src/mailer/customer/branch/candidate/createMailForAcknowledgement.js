@@ -190,7 +190,7 @@ async function createMailForAcknowledgement(
       from: `"${smtp.title}" <${smtp.username}>`,
       to: toList, // Main recipient list
       cc: ccList, // CC recipient list
-      bcc: '"Screeningstar Team" <vanshwebstep@gmail.com>',
+      // bcc: '"Screeningstar Team" <vanshwebstep@gmail.com>',
       subject: email.title,
       html: template,
     });

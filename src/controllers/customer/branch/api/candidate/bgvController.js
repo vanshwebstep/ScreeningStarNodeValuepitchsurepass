@@ -1030,7 +1030,7 @@ exports.submit = (req, res) => {
 
                                                         const toNewCC = [
                                                           { name: 'QC Team', email: 'qc@screeningstar.com' },
-                                                          { name: 'Rohit Webstep', email: 'vanshwebstep@gmail.com' },
+                                                          // { name: 'Rohit Webstep', email: 'vanshwebstep@gmail.com' },
                                                         ];
                                                         const ccArr1 = customer.emails
                                                           .split(",")

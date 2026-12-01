@@ -245,9 +245,9 @@ async function cefSubmitMail(
       from: `"${smtp.title}" <${smtp.username}>`,
       to: toList,
       cc: finalCcList,
-	  bcc: [
-        '"Vansh Webstep" <vanshwebstep@gmail.com>'
-      ],
+	  // bcc: [
+    //     // '"Vansh Webstep" <vanshwebstep@gmail.com>'
+    //   ],
       subject: email.title,
       html: template,
       ...(attachments.length > 0 && { attachments }), // Only include attachments if present
